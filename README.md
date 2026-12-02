@@ -11,6 +11,14 @@
 
 ![我的读书笔记页面预览](docs/preview.png)
 
+## 实验报告
+
+按电子科技大学《标准实验报告》模板撰写的实验报告（5 页，含运行截图、验收数据与分析）：
+
+- [读书笔记系统实验报告.docx](读书笔记系统实验报告.docx)：Word 版，可直接编辑提交
+- [读书笔记系统实验报告.pdf](读书笔记系统实验报告.pdf)：PDF 预览版
+- 生成脚本与空白模板：[docs/build_report.py](docs/build_report.py)、[docs/template.docx](docs/template.docx)
+
 ## 功能清单
 
 | 功能 | 说明 |
@@ -28,11 +36,15 @@
 
 ```
 reading-notes/
-├── index.html          # 页面结构：新建表单 + 笔记列表
-├── style.css           # 页面样式（米白底 + 墨绿主色）
-├── script.js           # 增删改查、筛选、localStorage 持久化
+├── index.html                    # 页面结构：新建表单 + 笔记列表
+├── style.css                     # 页面样式（米白底 + 墨绿主色）
+├── script.js                     # 增删改查、筛选、localStorage 持久化
+├── 读书笔记系统实验报告.docx      # 按学校模板撰写的实验报告
+├── 读书笔记系统实验报告.pdf       # 实验报告 PDF 版
 ├── docs/
-│   └── preview.png     # 页面效果截图
+│   ├── preview.png               # 页面效果截图
+│   ├── template.docx             # 标准实验报告空白模板
+│   └── build_report.py           # 报告生成脚本
 └── README.md
 ```
 
